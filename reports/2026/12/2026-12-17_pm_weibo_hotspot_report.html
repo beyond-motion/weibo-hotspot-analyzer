@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>微博热搜产品创意分析报告 - 2026年12月17日</title>
+    <style>
+        :root {
+            --primary-color: #FF6B35;
+            --secondary-color: #FF8C42;
+            --accent-excellent: #FFD23F;
+            --accent-good: #06A77D;
+            --bg-color: #FFF8F0;
+            --text-color: #2D3142;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .report-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 40px;
+            border-radius: 16px;
+            margin-bottom: 32px;
+        }
+        .report-header h1 { font-size: 32px; margin-bottom: 16px; }
+        .meta-info { display: flex; gap: 16px; flex-wrap: wrap; }
+        .meta-info span {
+            background: rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 20px;
+        }
+        h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+            border-left: 4px solid var(--primary-color);
+            padding-left: 12px;
+        }
+        .hotspot-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+        .hotspot-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .hotspot-header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+        .rank {
+            background: var(--primary-color);
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        .hotword { font-weight: 600; font-size: 16px; flex: 1; }
+        .hotness { font-size: 13px; color: #666; }
+        .tag { background: var(--primary-color); color: white; padding: 2px 8px; border-radius: 4px; font-size: 12px; }
+        .hotspot-detail {
+            background: white;
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 24px;
+        }
+        .idea-card {
+            background: var(--bg-color);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 16px;
+            border-left: 5px solid #E0E0E0;
+        }
+        .idea-card.excellent { border-left-color: var(--accent-excellent); }
+        .idea-card.good { border-left-color: var(--accent-good); }
+        .idea-header { display: flex; justify-content: space-between; margin-bottom: 12px; }
+        .idea-name { font-size: 18px; font-weight: 600; }
+        .score { font-size: 20px; font-weight: 700; color: var(--primary-color); }
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+        .badge.excellent { background: var(--accent-excellent); }
+        .badge.good { background: var(--accent-good); color: white; }
+        .idea-body p { margin-bottom: 8px; }
+        .idea-body ul { margin-left: 20px; margin-bottom: 12px; }
+        .idea-body strong { color: var(--primary-color); }
+        .statistics {
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            color: white;
+            padding: 32px;
+            border-radius: 16px;
+            margin-bottom: 32px;
+        }
+        .statistics h2 { color: white; border-left-color: white; }
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+        }
+        .stat-item { text-align: center; padding: 20px; background: rgba(255,255,255,0.1); border-radius: 12px; }
+        .stat-value { font-size: 36px; font-weight: 700; display: block; }
+        .stat-label { font-size: 14px; opacity: 0.9; }
+        .footer { text-align: center; padding: 32px; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="report-header">
+            <h1>微博热搜产品创意分析报告</h1>
+            <div class="meta-info">
+                <span>生成日期：2026-12-17</span>
+                <span>热搜总数：10</span>
+                <span>创意总数：10</span>
+            </div>
+        </header>
+
+        <h2>📊 热搜TOP10概览</h2>
+        <div class="hotspot-list">
+
+            <div class="hotspot-card">
+                <div class="hotspot-header">
+                    <span class="rank">1</span>
+                    <span class="hotword">后会友期正片删光文王线</span>
+                </div>
+                <div class="hotness">热度：综艺 240950 </div>
+            </div>
+
+            <div class="hotspot-card">
+                <div class="hotspot-header">
+                    <span class="rank">2</span>
+                    <span class="hotword">凌杀回应白小纯赢了</span>
+                </div>
+                <div class="hotness">热度：157280 </div>
+            </div>
+
+            <div class="hotspot-card">
+                <div class="hotspot-header">
+                    <span class="rank">3</span>
+                    <span class="hotword">中国高水平开放释放澎湃新动能</span>
+                </div>
+                <div class="hotness">热度：127872 </div>
+            </div>
+
+            <div class="hotspot-card">
+                <div class="hotspot-header">
+                    <span class="rank">4</span>
+                    <span class="hotword">苹果收紧Apple账户限制</span>
+                </div>
+                <div class="hotness">热度：127457 </div>
+            </div>
+
+            <div class="hotspot-card">
+                <div class="hotspot-header">
+                    <span class="rank">5</span>
+                    <span class="hotword">宇树科技35亿买理财研发不足3亿</span>
+                </div>
+                <div class="hotness">热度：126217 </div>
+            </div>
+
+            <div class="hotspot-card">
+                <div class="hotspot-header">
+                    <span class="rank">6</span>
+                    <span class="hotword">王大陆</span>
+                </div>
+                <div class="hotness">热度：125287 </div>
+            </div>
+
+            <div class="hotspot-card">
+                <div class="hotspot-header">
+                    <span class="rank">7</span>
+                    <span class="hotword">全线控三激光全新智己LS9上市</span>
+                </div>
+                <div class="hotness">热度： </div>
+            </div>
+
+            <div class="hotspot-card">
+                <div class="hotspot-header">
+                    <span class="rank">8</span>
+                    <span class="hotword">官方通报哈尔滨猪肉事件</span>
+                </div>
+                <div class="hotness">热度：123594 </div>
+            </div>
+
+            <div class="hotspot-card">
+                <div class="hotspot-header">
+                    <span class="rank">9</span>
+                    <span class="hotword">一天三顿热饭把德国女友逼疯了</span>
+                </div>
+                <div class="hotness">热度：112546 </div>
+            </div>
+
+            <div class="hotspot-card">
+                <div class="hotspot-header">
+                    <span class="rank">10</span>
+                    <span class="hotword">发明这个攒钱法的人是天才</span>
+                </div>
+                <div class="hotness">热度：103580 <span class="tag">热</span></div>
+            </div>
+
+        </div>
+
+        <h2>🔍 详细产品创意分析</h2>
+
+        <div class="hotspot-detail">
+            <div class="hotspot-header">
+                <span class="rank">1</span>
+                <span class="hotword">后会友期正片删光文王线</span>
+            </div>
+            <p><strong>热度指数：</strong>240950</p>
+            <div class="product-ideas">
+
+                <div class="idea-card ">
+                    <div class="idea-header">
+                        <span class="idea-name">「后会友期正片删光文王线」分析失败</span>
+                        <span>
+                            <span class="score">0分</span>
+                            
+                        </span>
+                    </div>
+                    <div class="idea-body">
+                        <p><strong>核心功能：</strong></p>
+                        <ul><li>错误: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850058826136008268d9d6pttZ5K5J)","type":"new_api_error"}}</li></ul>
+                        <p><strong>目标用户：</strong>无法生成</p>
+                        <p><strong>产品描述：</strong>API 调用失败: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850058826136008268d9d6pttZ5K5J)","type":"new_api_error"}}</p>
+                        <p><strong>评分：</strong>有趣度 0分 × 80% + 有用度 0分 × 20%</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hotspot-detail">
+            <div class="hotspot-header">
+                <span class="rank">2</span>
+                <span class="hotword">凌杀回应白小纯赢了</span>
+            </div>
+            <p><strong>热度指数：</strong>157280</p>
+            <div class="product-ideas">
+
+                <div class="idea-card ">
+                    <div class="idea-header">
+                        <span class="idea-name">「凌杀回应白小纯赢了」分析失败</span>
+                        <span>
+                            <span class="score">0分</span>
+                            
+                        </span>
+                    </div>
+                    <div class="idea-body">
+                        <p><strong>核心功能：</strong></p>
+                        <ul><li>错误: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850064667783008268d9d6Wle0Miib)","type":"new_api_error"}}</li></ul>
+                        <p><strong>目标用户：</strong>无法生成</p>
+                        <p><strong>产品描述：</strong>API 调用失败: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850064667783008268d9d6Wle0Miib)","type":"new_api_error"}}</p>
+                        <p><strong>评分：</strong>有趣度 0分 × 80% + 有用度 0分 × 20%</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hotspot-detail">
+            <div class="hotspot-header">
+                <span class="rank">3</span>
+                <span class="hotword">中国高水平开放释放澎湃新动能</span>
+            </div>
+            <p><strong>热度指数：</strong>127872</p>
+            <div class="product-ideas">
+
+                <div class="idea-card ">
+                    <div class="idea-header">
+                        <span class="idea-name">「中国高水平开放释放澎湃新动能」分析失败</span>
+                        <span>
+                            <span class="score">0分</span>
+                            
+                        </span>
+                    </div>
+                    <div class="idea-body">
+                        <p><strong>核心功能：</strong></p>
+                        <ul><li>错误: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850070666203008268d9d60KlYqhZD)","type":"new_api_error"}}</li></ul>
+                        <p><strong>目标用户：</strong>无法生成</p>
+                        <p><strong>产品描述：</strong>API 调用失败: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850070666203008268d9d60KlYqhZD)","type":"new_api_error"}}</p>
+                        <p><strong>评分：</strong>有趣度 0分 × 80% + 有用度 0分 × 20%</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hotspot-detail">
+            <div class="hotspot-header">
+                <span class="rank">4</span>
+                <span class="hotword">苹果收紧Apple账户限制</span>
+            </div>
+            <p><strong>热度指数：</strong>127457</p>
+            <div class="product-ideas">
+
+                <div class="idea-card ">
+                    <div class="idea-header">
+                        <span class="idea-name">「苹果收紧Apple账户限制」分析失败</span>
+                        <span>
+                            <span class="score">0分</span>
+                            
+                        </span>
+                    </div>
+                    <div class="idea-body">
+                        <p><strong>核心功能：</strong></p>
+                        <ul><li>错误: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850076650761008268d9d6DMKnreKW)","type":"new_api_error"}}</li></ul>
+                        <p><strong>目标用户：</strong>无法生成</p>
+                        <p><strong>产品描述：</strong>API 调用失败: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850076650761008268d9d6DMKnreKW)","type":"new_api_error"}}</p>
+                        <p><strong>评分：</strong>有趣度 0分 × 80% + 有用度 0分 × 20%</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hotspot-detail">
+            <div class="hotspot-header">
+                <span class="rank">5</span>
+                <span class="hotword">宇树科技35亿买理财研发不足3亿</span>
+            </div>
+            <p><strong>热度指数：</strong>126217</p>
+            <div class="product-ideas">
+
+                <div class="idea-card ">
+                    <div class="idea-header">
+                        <span class="idea-name">「宇树科技35亿买理财研发不足3亿」分析失败</span>
+                        <span>
+                            <span class="score">0分</span>
+                            
+                        </span>
+                    </div>
+                    <div class="idea-body">
+                        <p><strong>核心功能：</strong></p>
+                        <ul><li>错误: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850082491921008268d9d6VqDTOO0A)","type":"new_api_error"}}</li></ul>
+                        <p><strong>目标用户：</strong>无法生成</p>
+                        <p><strong>产品描述：</strong>API 调用失败: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850082491921008268d9d6VqDTOO0A)","type":"new_api_error"}}</p>
+                        <p><strong>评分：</strong>有趣度 0分 × 80% + 有用度 0分 × 20%</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hotspot-detail">
+            <div class="hotspot-header">
+                <span class="rank">6</span>
+                <span class="hotword">王大陆</span>
+            </div>
+            <p><strong>热度指数：</strong>125287</p>
+            <div class="product-ideas">
+
+                <div class="idea-card ">
+                    <div class="idea-header">
+                        <span class="idea-name">「王大陆」分析失败</span>
+                        <span>
+                            <span class="score">0分</span>
+                            
+                        </span>
+                    </div>
+                    <div class="idea-body">
+                        <p><strong>核心功能：</strong></p>
+                        <ul><li>错误: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850088453306008268d9d6eSfLCA4i)","type":"new_api_error"}}</li></ul>
+                        <p><strong>目标用户：</strong>无法生成</p>
+                        <p><strong>产品描述：</strong>API 调用失败: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850088453306008268d9d6eSfLCA4i)","type":"new_api_error"}}</p>
+                        <p><strong>评分：</strong>有趣度 0分 × 80% + 有用度 0分 × 20%</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hotspot-detail">
+            <div class="hotspot-header">
+                <span class="rank">7</span>
+                <span class="hotword">全线控三激光全新智己LS9上市</span>
+            </div>
+            <p><strong>热度指数：</strong>0</p>
+            <div class="product-ideas">
+
+                <div class="idea-card ">
+                    <div class="idea-header">
+                        <span class="idea-name">「全线控三激光全新智己LS9上市」分析失败</span>
+                        <span>
+                            <span class="score">0分</span>
+                            
+                        </span>
+                    </div>
+                    <div class="idea-body">
+                        <p><strong>核心功能：</strong></p>
+                        <ul><li>错误: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850094449283008268d9d6bnLVN2IL)","type":"new_api_error"}}</li></ul>
+                        <p><strong>目标用户：</strong>无法生成</p>
+                        <p><strong>产品描述：</strong>API 调用失败: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850094449283008268d9d6bnLVN2IL)","type":"new_api_error"}}</p>
+                        <p><strong>评分：</strong>有趣度 0分 × 80% + 有用度 0分 × 20%</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hotspot-detail">
+            <div class="hotspot-header">
+                <span class="rank">8</span>
+                <span class="hotword">官方通报哈尔滨猪肉事件</span>
+            </div>
+            <p><strong>热度指数：</strong>123594</p>
+            <div class="product-ideas">
+
+                <div class="idea-card ">
+                    <div class="idea-header">
+                        <span class="idea-name">「官方通报哈尔滨猪肉事件」分析失败</span>
+                        <span>
+                            <span class="score">0分</span>
+                            
+                        </span>
+                    </div>
+                    <div class="idea-body">
+                        <p><strong>核心功能：</strong></p>
+                        <ul><li>错误: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850100339132008268d9d6wMhrTmVl)","type":"new_api_error"}}</li></ul>
+                        <p><strong>目标用户：</strong>无法生成</p>
+                        <p><strong>产品描述：</strong>API 调用失败: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850100339132008268d9d6wMhrTmVl)","type":"new_api_error"}}</p>
+                        <p><strong>评分：</strong>有趣度 0分 × 80% + 有用度 0分 × 20%</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hotspot-detail">
+            <div class="hotspot-header">
+                <span class="rank">9</span>
+                <span class="hotword">一天三顿热饭把德国女友逼疯了</span>
+            </div>
+            <p><strong>热度指数：</strong>112546</p>
+            <div class="product-ideas">
+
+                <div class="idea-card ">
+                    <div class="idea-header">
+                        <span class="idea-name">「一天三顿热饭把德国女友逼疯了」分析失败</span>
+                        <span>
+                            <span class="score">0分</span>
+                            
+                        </span>
+                    </div>
+                    <div class="idea-body">
+                        <p><strong>核心功能：</strong></p>
+                        <ul><li>错误: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850106218471008268d9d6vbj3DX2V)","type":"new_api_error"}}</li></ul>
+                        <p><strong>目标用户：</strong>无法生成</p>
+                        <p><strong>产品描述：</strong>API 调用失败: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850106218471008268d9d6vbj3DX2V)","type":"new_api_error"}}</p>
+                        <p><strong>评分：</strong>有趣度 0分 × 80% + 有用度 0分 × 20%</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hotspot-detail">
+            <div class="hotspot-header">
+                <span class="rank">10</span>
+                <span class="hotword">发明这个攒钱法的人是天才 [热]</span>
+            </div>
+            <p><strong>热度指数：</strong>103580</p>
+            <div class="product-ideas">
+
+                <div class="idea-card ">
+                    <div class="idea-header">
+                        <span class="idea-name">「发明这个攒钱法的人是天才」分析失败</span>
+                        <span>
+                            <span class="score">0分</span>
+                            
+                        </span>
+                    </div>
+                    <div class="idea-body">
+                        <p><strong>核心功能：</strong></p>
+                        <ul><li>错误: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850111998899008268d9d6GrJWmkll)","type":"new_api_error"}}</li></ul>
+                        <p><strong>目标用户：</strong>无法生成</p>
+                        <p><strong>产品描述：</strong>API 调用失败: API 调用失败 (HTTP 401): {"error":{"code":"","message":"Invalid token (request id: 202612171850111998899008268d9d6GrJWmkll)","type":"new_api_error"}}</p>
+                        <p><strong>评分：</strong>有趣度 0分 × 80% + 有用度 0分 × 20%</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="statistics">
+            <h2>📈 数据统计</h2>
+            <div class="stat-grid">
+                <div class="stat-item">
+                    <span class="stat-value">10</span>
+                    <span class="stat-label">创意总数</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">0</span>
+                    <span class="stat-label">优秀创意（>80分）</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">0</span>
+                    <span class="stat-label">良好创意（60-80分）</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">0.0</span>
+                    <span class="stat-label">平均评分</span>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>本报告由AI自动生成 | 仅供参考 | 微博热搜数据来源：天聚数行API</p>
+            <p>生成时间：2026-12-17 18:50:11</p>
+        </footer>
+    </div>
+</body>
+</html>
